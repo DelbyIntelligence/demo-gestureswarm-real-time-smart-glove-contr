@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Robot Arm -->
+  <circle cx="30" cy="70" r="5" fill="url(#grad)" />
+  <line x1="30" y1="70" x2="35" y2="50" stroke="url(#grad)" stroke-width="3"/>
+  <circle cx="35" cy="50" r="4" fill="url(#grad)" />
+  <line x1="35" y1="50" x2="30" y2="30" stroke="url(#grad)" stroke-width="3"/>
+  <circle cx="30" cy="30" r="5" fill="#00d4ff" />
+
+  <!-- Drone -->
+  <rect x="60" y="35" width="15" height="5" fill="url(#grad)" rx="2" />
+  <circle cx="58" cy="32" r="3" fill="#00d4ff" />
+  <circle cx="77" cy="32" r="3" fill="#00d4ff" />
+  <circle cx="58" cy="43" r="3" fill="#00d4ff" />
+  <circle cx="77" cy="43" r="3" fill="#00d4ff" />
+
+  <!-- Hand gesture indicator -->
+  <path d="M 15 85 Q 18 80 20 85 Q 22 80 25 85" stroke="#00d4ff" stroke-width="2" fill="none"/>
+  <path d="M 75 60 Q 78 55 80 60 Q 82 55 85 60" stroke="#ff9800" stroke-width="2" fill="none"/>
+</svg>
